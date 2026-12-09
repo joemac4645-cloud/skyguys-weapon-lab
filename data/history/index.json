@@ -1,5 +1,18 @@
 [
   {
+    "at": "2026-12-09T11:18:16Z",
+    "count": 3,
+    "new": 1,
+    "removed": 0,
+    "weapons": [
+      "M39 EMR",
+      "SVDM",
+      "Mk 1 Mod 0"
+    ],
+    "oldHash": "04637068eecb4624",
+    "newHash": "c162a36d62c942e6"
+  },
+  {
     "at": "2026-11-20T07:13:04Z",
     "count": 1,
     "new": 0,
