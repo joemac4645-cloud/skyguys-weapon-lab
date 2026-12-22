@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastCheckedAt": "2026-12-21T17:54:32Z",
+  "lastCheckedAt": "2026-12-22T02:08:14Z",
   "lastDataChangeAt": "2026-12-09T11:18:16Z",
   "source": "https://raw.githubusercontent.com/raymdl/BF6-Weapon-Analyzer/main/data/weapons.json",
   "rosterCount": 69,
-  "rosterSha256": "c162a36d62c942e61664696a18ad44e5a3bcad99c250866b0c90a7b98395a548",
+  "rosterSha256": "c24bcd7f3f768108e20d1f91601c583747009c80bbd1274e3c05d52f90f43518",
   "officialPatchInterims": [],
   "gameUpdate": "2.1.2.0",
   "currentCheckChanges": 0,
